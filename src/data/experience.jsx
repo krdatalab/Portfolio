@@ -1,0 +1,58 @@
+export const experiences = [
+  {
+    organization: "Ensign College",
+    jobTitle: "Student Employee - HEJI/Institute",
+    startYear: "2026",
+    endYear: "current",
+    logo: "/portfolio/ensign.svg",
+  },
+  {
+    organization: "Brigham Young University",
+    jobTitle: "Research Assistant",
+    startYear: "2024",
+    endYear: "2025",
+    logo: "/portfolio/ensign.svg",
+  },
+  {
+    organization: "Fiji LDS Church College",
+    jobTitle: "Chemistry Teacher",
+    startYear: "2016",
+    endYear: "2023",
+    logo: "/portfolio/ensign.svg",
+  },
+  {
+    organization: "The University of Fiji",
+    jobTitle: "Research Assistant",
+    startYear: "2015",
+    endYear: "2016",
+    logo: "/portfolio/ensign.svg",
+  },
+  {
+    organization: "Sugar Research Institute of Fiji",
+    jobTitle: "Intern",
+    startYear: "2015",
+    endYear: "2015",
+    logo: "/portfolio/ensign.svg",
+  },
+  {
+    organization: "Empower Pacific",
+    jobTitle: "Health Screening Counselor",
+    startYear: "2013",
+    endYear: "2013",
+    logo: "/portfolio/ensign.svg",
+  },
+  {
+    organization: "Dental Center",
+    jobTitle: "Dental Assistant",
+    startYear: "2012",
+    endYear: "2013",
+    logo: "/portfolio/ensign.svg",
+  },
+  {
+    organization: "Polynesian Cultural Center",
+    jobTitle: "Customer Service",
+    startYear: "2005",
+    endYear: "2010",
+    logo: "/portfolio/ensign.svg",
+  },
+];
